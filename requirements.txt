@@ -1,0 +1,28 @@
+# Core Scraping
+selenium==4.15.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.2
+requests==2.31.0
+
+# Data Handling
+pandas==2.1.4
+numpy==1.26.2
+openpyxl==3.1.5
+
+# GUI (Standard Tkinter - comes with Python)
+Pillow==10.1.0
+
+# PDF Generation
+reportlab==4.0.7
+fpdf2==2.7.6
+
+# Data Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Utilities
+python-dateutil==2.8.2
+tqdm==4.66.1
+urllib3==1.26.18
+
+# NO customtkinter - using standard tkinter (built into Python)

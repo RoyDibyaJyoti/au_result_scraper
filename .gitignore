@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+au_result/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# Runtime artifacts
+current_captcha.png
+
+# Generated outputs
+results/
